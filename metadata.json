@@ -1,0 +1,6 @@
+{
+  "name": "LHG Mining - Gestão de Espaços",
+  "description": "Gestão e Agendamento de Salas de Reunião e Estações de Trabalho da LHG Mining.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
